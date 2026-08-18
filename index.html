@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Otaku Picks | Anime Recommendations</title>
+    <meta
+      name="description"
+      content="Discover standout anime recommendations for every mood, genre, and binge session."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <div class="brand">
+          <span class="brand-mark">A</span>
+          <span>Otaku Picks</span>
+        </div>
+        <nav>
+          <a href="#discover">Discover</a>
+          <a href="#moods">Moods</a>
+          <a href="#featured">Featured</a>
+          <a href="#watchlist">My Watchlist</a>
+        </nav>
+        <button class="nav-button" id="watchlistBtn">My Watchlist</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Curated for your next obsession</p>
+            <h1>Find anime that matches your mood, genre, and energy.</h1>
+            <p class="subtitle">
+              From heart-stopping action to cozy comfort shows, discover your next must-watch.
+            </p>
+            <div class="cta-row">
+              <a href="#discover" class="primary-btn">Explore picks</a>
+              <a href="#featured" class="secondary-btn">Featured list</a>
+            </div>
+            <div class="stats">
+              <div>
+                <strong>1200+</strong>
+                <span>titles reviewed</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>community rating</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>binge-ready picks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="panel-card">
+              <div class="panel-badge">Trending this week</div>
+              <div class="panel-image">
+                <img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/21-kLK8V0YXc1nQ.jpg" alt="One Piece poster">
+              </div>
+              <div class="panel-header">
+                <div>
+                  <p class="tiny-label">Top pick</p>
+                  <h2>One Piece</h2>
+                </div>
+                <span class="score">10</span>
+              </div>
+              <div class="panel-meta">
+                <span>Adventure</span>
+                <span>Action</span>
+                <span>Comedy</span>
+              </div>
+              <p>
+                A timeless adventure with unforgettable characters and incredible world-building.
+              </p>
+              <div class="mini-bars" aria-label="Recommendation highlights">
+                <span style="height: 36%"></span>
+                <span style="height: 62%"></span>
+                <span style="height: 76%"></span>
+                <span style="height: 82%"></span>
+                <span style="height: 94%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="moods" class="mood-section container">
+        <div class="section-heading">
+          <p class="eyebrow">Pick your vibe</p>
+          <h2>What are you in the mood for?</h2>
+        </div>
+        <div class="mood-buttons" aria-label="Mood filters">
+          <button class="mood-btn active" data-mood="All">All</button>
+          <button class="mood-btn" data-mood="Epic">Epic</button>
+          <button class="mood-btn" data-mood="Cozy">Cozy</button>
+          <button class="mood-btn" data-mood="Dark">Dark</button>
+          <button class="mood-btn" data-mood="Heartfelt">Heartfelt</button>
+          <button class="mood-btn" data-mood="Mind-bending">Mind-bending</button>
+        </div>
+      </section>
+
+      <section id="discover" class="discover section container">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Discover</p>
+            <h2>Handpicked recommendations</h2>
+          </div>
+          <div class="toolbar">
+            <label class="search-wrap" for="search">
+              <span>Search</span>
+              <input id="search" type="text" placeholder="Type an anime title or genre" />
+            </label>
+            <label class="select-wrap" for="genreFilter">
+              <span>Genre</span>
+              <select id="genreFilter">
+                <option value="All">All genres</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Cooking">Cooking</option>
+                <option value="Drama">Drama</option>
+                <option value="Fantasy">Fantasy</option>
+                <option value="Mystery">Mystery</option>
+                <option value="Romance">Romance</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Sports">Sports</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div id="animeGrid" class="anime-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="featured" class="featured container">
+        <div class="section-heading">
+          <p class="eyebrow">Why people keep coming back</p>
+          <h2>What makes our recommendations stand out</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🎧</div>
+            <h3>Curated by vibe</h3>
+            <p>We match shows to your emotional energy, not just a random top 10.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🧠</div>
+            <h3>Deep genre picks</h3>
+            <p>Shortlist recommendations across action, dark fantasy, romance, and more.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3>Beginner friendly</h3>
+            <p>Perfect for new anime viewers who want the best starting points.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="watchlist" class="watchlist container" style="display: none;">
+        <div class="section-heading">
+          <p class="eyebrow">Personal Library</p>
+          <h2>My Watchlist</h2>
+          <p class="watchlist-description">Anime you've saved for later</p>
+        </div>
+        <div id="watchlistGrid" class="anime-grid">
+          <div class="empty-state">
+            <h3>Your watchlist is empty</h3>
+            <p>Start adding anime to your watchlist to keep track of what you want to watch!</p>
+            <a href="#discover" class="primary-btn" style="margin-top: 16px;">Explore recommendations</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Otaku Picks</p>
+        <p>Built for anime fans who want their next favorite watch.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
