@@ -3,11 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Otaku Picks | Anime Recommendations</title>
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Otaku Picks" />
     <meta
       name="description"
-      content="Discover standout anime recommendations for every mood, genre, and binge session."
+      content="Discover standout anime recommendations for every mood, genre, and binge session. Find your next favorite series, from epic action to cozy romance and mind-bending thrillers."
     />
+    <meta name="keywords" content="anime recommendations, anime picks, best anime, romance anime, mystery anime, sci-fi anime, isekai anime, watchlist anime" />
+    <title>Otaku Picks | Anime Recommendations</title>
+    <link rel="canonical" href="https://andrewdanso-cmyk.github.io/website-/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Otaku Picks" />
+    <meta property="og:title" content="Otaku Picks | Anime Recommendations" />
+    <meta property="og:description" content="Discover standout anime recommendations for every mood, genre, and binge session. Find your next favorite series, from epic action to cozy romance and mind-bending thrillers." />
+    <meta property="og:url" content="https://andrewdanso-cmyk.github.io/website-/" />
+    <meta property="og:image" content="https://s4.anilist.co/file/anilistcdn/media/anime/cover/21-kLK8V0YXc1nQ.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Otaku Picks | Anime Recommendations" />
+    <meta name="twitter:description" content="Discover standout anime recommendations for every mood, genre, and binge session." />
+    <meta name="twitter:image" content="https://s4.anilist.co/file/anilistcdn/media/anime/cover/21-kLK8V0YXc1nQ.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,23 +31,25 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <header class="topbar">
       <div class="container nav">
-        <div class="brand">
-          <span class="brand-mark">A</span>
+        <div class="brand" aria-label="Otaku Picks home">
+          <span class="brand-mark" aria-hidden="true">A</span>
           <span>Otaku Picks</span>
         </div>
-        <nav>
-          <a href="#discover">Discover</a>
+        <nav aria-label="Main navigation">
+          <a href="#discover" data-nav="discover">Discover</a>
           <a href="#moods">Moods</a>
           <a href="#featured">Featured</a>
           <a href="#watchlist">My Watchlist</a>
         </nav>
-        <button class="nav-button" id="watchlistBtn">My Watchlist</button>
+        <button class="nav-button" id="watchlistBtn" aria-label="Open my watchlist">My Watchlist</button>
       </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-content">
@@ -43,7 +59,7 @@
               From heart-stopping action to cozy comfort shows, discover your next must-watch.
             </p>
             <div class="cta-row">
-              <a href="#discover" class="primary-btn">Explore picks</a>
+              <a href="#discover" class="primary-btn" data-nav="discover">Explore picks</a>
               <a href="#featured" class="secondary-btn">Featured list</a>
             </div>
             <div class="stats">
@@ -101,29 +117,29 @@
           <h2>What are you in the mood for?</h2>
         </div>
         <div class="mood-buttons" aria-label="Mood filters">
-          <button class="mood-btn active" data-mood="All">All</button>
-          <button class="mood-btn" data-mood="Epic">Epic</button>
-          <button class="mood-btn" data-mood="Cozy">Cozy</button>
-          <button class="mood-btn" data-mood="Dark">Dark</button>
-          <button class="mood-btn" data-mood="Heartfelt">Heartfelt</button>
-          <button class="mood-btn" data-mood="Mind-bending">Mind-bending</button>
+          <button class="mood-btn active" data-mood="All" aria-pressed="true">All</button>
+          <button class="mood-btn" data-mood="Epic" aria-pressed="false">Epic</button>
+          <button class="mood-btn" data-mood="Cozy" aria-pressed="false">Cozy</button>
+          <button class="mood-btn" data-mood="Dark" aria-pressed="false">Dark</button>
+          <button class="mood-btn" data-mood="Heartfelt" aria-pressed="false">Heartfelt</button>
+          <button class="mood-btn" data-mood="Mind-bending" aria-pressed="false">Mind-bending</button>
         </div>
       </section>
 
-      <section id="discover" class="discover section container">
+      <section id="discover" class="discover section container" aria-label="Anime recommendations">
         <div class="section-heading split">
           <div>
             <p class="eyebrow">Discover</p>
-            <h2>Handpicked recommendations</h2>
+            <h2 id="discoverTitle">100+ anime recommendations</h2>
           </div>
           <div class="toolbar">
             <label class="search-wrap" for="search">
               <span>Search</span>
-              <input id="search" type="text" placeholder="Type an anime title or genre" />
+              <input id="search" type="text" placeholder="Type an anime title or genre" aria-label="Search anime recommendations" />
             </label>
             <label class="select-wrap" for="genreFilter">
               <span>Genre</span>
-              <select id="genreFilter">
+              <select id="genreFilter" aria-label="Filter by genre">
                 <option value="All">All genres</option>
                 <option value="Action">Action</option>
                 <option value="Adventure">Adventure</option>
@@ -131,6 +147,7 @@
                 <option value="Cooking">Cooking</option>
                 <option value="Drama">Drama</option>
                 <option value="Fantasy">Fantasy</option>
+                <option value="Isekai">Isekai</option>
                 <option value="Mystery">Mystery</option>
                 <option value="Romance">Romance</option>
                 <option value="Sci-Fi">Sci-Fi</option>
@@ -140,7 +157,7 @@
           </div>
         </div>
 
-        <div id="animeGrid" class="anime-grid" aria-live="polite"></div>
+        <div id="animeGrid" class="anime-grid" aria-live="polite" aria-label="Anime recommendation results"></div>
       </section>
 
       <section id="featured" class="featured container">
@@ -174,11 +191,14 @@
           <h2>My Watchlist</h2>
           <p class="watchlist-description">Anime you've saved for later</p>
         </div>
+
+        <div id="moreLikeThis" class="more-like-this"></div>
+
         <div id="watchlistGrid" class="anime-grid">
           <div class="empty-state">
             <h3>Your watchlist is empty</h3>
             <p>Start adding anime to your watchlist to keep track of what you want to watch!</p>
-            <a href="#discover" class="primary-btn" style="margin-top: 16px;">Explore recommendations</a>
+            <a href="#discover" class="primary-btn" data-nav="discover" style="margin-top: 16px;">Explore recommendations</a>
           </div>
         </div>
       </section>
@@ -190,6 +210,7 @@
         <p>Built for anime fans who want their next favorite watch.</p>
       </div>
     </footer>
+    <div id="liveRegion" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
     <script src="script.js"></script>
   </body>
